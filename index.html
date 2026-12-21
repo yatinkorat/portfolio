@@ -56,7 +56,7 @@ nav.scrolled{box-shadow:0 4px 30px rgba(0,0,0,0.08);}
 .blob1{width:600px;height:600px;background:rgba(37,99,235,0.07);top:-200px;right:-100px;}
 .blob2{width:400px;height:400px;background:rgba(124,58,237,0.06);bottom:-100px;left:-80px;}
 .blob3{width:250px;height:250px;background:rgba(59,130,246,0.08);top:30%;left:40%;}
-.hero-inner{max-width:960px;margin:0 auto;width:100%;position:relative;z-index:1;display:grid;grid-template-columns:1fr auto;gap:4rem;align-items:center;}
+.hero-inner{max-width:960px;margin:0 auto;width:100%;position:relative;z-index:1;display:grid;grid-template-columns:1fr;align-items:center;}
 .hero-badge{
   display:inline-flex;align-items:center;gap:8px;
   background:white;border:1px solid var(--blue-border);
@@ -139,6 +139,19 @@ nav.scrolled{box-shadow:0 4px 30px rgba(0,0,0,0.08);}
 .tech-row{display:flex;flex-wrap:wrap;gap:7px;}
 .tech-tag{background:var(--blue-light);color:var(--blue);font-size:0.74rem;font-weight:600;padding:4px 12px;border-radius:20px;border:1px solid var(--blue-border);}
 
+.status-block{margin-bottom:1rem;}
+.status-block h4{font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#15803d;margin-bottom:0.35rem;}
+.status-block.planned h4{color:#a16207;}
+.status-block ul{padding-left:1.2rem;}
+.status-block li{font-size:0.86rem;line-height:1.75;}
+.stack-label{font-size:0.74rem;font-weight:600;color:var(--muted);margin-bottom:0.4rem;}
+.edu-honour{display:inline-block;font-size:0.8rem;font-weight:600;color:var(--blue);background:var(--blue-light);border:1px solid var(--blue-border);border-radius:10px;padding:6px 12px;}
+.contact-item a{color:var(--blue);}
+
+.hero-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:1.4rem;font-size:0.85rem;font-weight:500;color:var(--muted);}
+.hero-links a{color:var(--blue);text-decoration:none;}
+.hero-links a:hover{text-decoration:underline;}
+
 /* EXPERIENCE */
 .exp-cards{display:grid;gap:1.2rem;}
 .exp-card{background:white;border:1.5px solid var(--border);border-radius:18px;padding:1.8rem 2.2rem;transition:all 0.3s;}
@@ -154,6 +167,8 @@ nav.scrolled{box-shadow:0 4px 30px rgba(0,0,0,0.08);}
 .edu-timeline{position:relative;padding-left:2.5rem;}
 .edu-timeline::before{content:'';position:absolute;left:9px;top:14px;bottom:14px;width:2px;background:linear-gradient(to bottom,var(--blue),var(--purple));border-radius:2px;}
 .edu-item{position:relative;margin-bottom:1.6rem;}
+.edu-item:last-child{margin-bottom:0;}
+.edu-item:last-child .edu-years{margin-bottom:0;}
 .edu-node{position:absolute;left:-2.5rem;top:18px;width:18px;height:18px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--purple));border:3px solid white;box-shadow:0 0 0 3px var(--blue-mid),0 4px 12px rgba(37,99,235,0.3);}
 .edu-card{background:white;border:1.5px solid var(--border);border-radius:16px;padding:1.6rem 2rem;transition:all 0.3s;}
 .edu-card:hover{box-shadow:0 8px 24px rgba(37,99,235,0.08);border-color:var(--blue-border);}
@@ -170,12 +185,13 @@ nav.scrolled{box-shadow:0 4px 30px rgba(0,0,0,0.08);}
 .docs-box p{font-size:0.85rem;color:var(--muted);}
 
 /* FOOTER */
-footer{background:var(--dark);color:#475569;padding:3.5rem 4rem;text-align:center;}
-.footer-logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--purple));display:flex;align-items:center;justify-content:center;color:white;font-weight:900;font-size:1rem;margin:0 auto 1rem;}
-.footer-name{font-size:1rem;font-weight:700;color:white;margin-bottom:0.4rem;}
-.footer-sub{font-size:0.84rem;color:#64748b;line-height:1.9;margin-bottom:1.5rem;}
-.footer-divider{width:40px;height:2px;background:linear-gradient(90deg,var(--blue),var(--purple));border-radius:2px;margin:1.5rem auto;}
-.footer-copy{font-size:0.75rem;color:#334155;}
+footer{background:var(--dark);color:#cbd5e1;padding:2.5rem 1.5rem 1.8rem;text-align:center;}
+.footer-name{font-size:1.05rem;font-weight:700;color:white;margin-bottom:0.25rem;}
+.footer-sub{font-size:0.85rem;color:#94a3b8;margin-bottom:1.1rem;}
+.footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 28px;font-size:0.9rem;}
+.footer-links a{color:#93c5fd;text-decoration:none;}
+.footer-links a:hover{text-decoration:underline;}
+.footer-copy{font-size:0.75rem;color:#94a3b8;border-top:1px solid #1e293b;max-width:960px;margin:1.6rem auto 0;padding-top:1.2rem;}
 
 /* ANIMATIONS */
 @keyframes fadeUp{from{opacity:0;transform:translateY(25px);}to{opacity:1;transform:translateY(0);}}
@@ -308,8 +324,8 @@ footer{background:var(--dark);color:#475569;padding:3.5rem 4rem;text-align:cente
   </a>
   <ul class="nav-links">
     <li><a href="#profile">Profile</a></li>
-    <li><a href="#resume">Resume</a></li>
-    <li><a href="#work-samples">Work Samples</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#work-samples">Projects</a></li>
     <li><a href="#education">Education</a></li>
   </ul>
 </nav>
@@ -322,11 +338,12 @@ footer{background:var(--dark);color:#475569;padding:3.5rem 4rem;text-align:cente
     <div class="hero-left">
       <div class="hero-badge"><span class="live-dot"></span> Open to Opportunities</div>
       <h1>Hi, I'm <span class="gradient-text">Yatin Korat</span></h1>
-      <div class="hero-role">Software Developer &amp; CS Student at George Brown College</div>
-      <p class="hero-desc">1+ year of professional experience building full-stack applications, RESTful APIs, and scalable database systems. Passionate about clean, maintainable code.</p>
+      <div class="hero-role">Software Developer &amp; Computer Programming and Analysis Student at George Brown Polytechnic</div>
+      <p class="hero-desc">One year of professional experience building web applications and REST APIs. Final semester, graduating April 2027.</p>
       <div class="hero-chips">
         <span class="chip">C# &amp; Java</span>
         <span class="chip">Node.js</span>
+        <span class="chip">TypeScript</span>
         <span class="chip">MySQL &amp; PostgreSQL</span>
         <span class="chip">REST APIs</span>
         <span class="chip">ASP.NET Core</span>
@@ -334,28 +351,13 @@ footer{background:var(--dark);color:#475569;padding:3.5rem 4rem;text-align:cente
       </div>
       <div class="hero-btns">
         <a href="#work-samples" class="btn-primary">View My Work ↓</a>
-        <a href="assets/Yatin_Resume.pdf" target="_blank" class="btn-ghost">Download Resume ↗</a>
+        <a href="assets/Yatin_Korat_Resume.pdf" download class="btn-ghost">Download Resume ↓</a>
       </div>
-    </div>
-    <div class="hero-right">
-      <div class="stats-card">
-        <div class="stat-item">
-          <div class="stat-num"><span>1+</span></div>
-          <div class="stat-label">Year Professional Experience</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-num"><span>2</span></div>
-          <div class="stat-label">Full-Stack Projects Built</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-num"><span>6+</span></div>
-          <div class="stat-label">Programming Languages</div>
-        </div>
-        <div class="contact-row">
-          <div class="contact-item"><div class="c-icon">📍</div>North York, Ontario</div>
-          <div class="contact-item"><div class="c-icon">✉️</div>yatin.korat@georgebrown.ca</div>
-          <div class="contact-item"><div class="c-icon">📞</div>(289) 890-2804</div>
-        </div>
+      <div class="hero-links">
+        <a href="mailto:yatinkorat209@gmail.com">✉️ Email</a>
+        <a href="https://www.linkedin.com/in/yatin-korat-812b4b31b/" target="_blank" rel="noopener">🔗 LinkedIn</a>
+        <a href="https://github.com/yatinkorat" target="_blank" rel="noopener">💻 GitHub</a>
+        <span>📍 North York, Ontario</span>
       </div>
     </div>
   </div>
@@ -366,100 +368,24 @@ footer{background:var(--dark);color:#475569;padding:3.5rem 4rem;text-align:cente
     <div class="section-tag reveal"><span class="tag-dot"></span> About Me</div>
     <h2 class="reveal">Profile</h2>
     <div class="bio-wrap reveal">
-      I'm a software developer and Computer Programming &amp; Analysis student at George Brown College in Toronto, currently in my second year of a three-year diploma program.<br><br>
-      I bring over a year of hands-on professional experience as a Software Developer at InfoSoft Solutions, where I built and maintained web applications, designed RESTful APIs, and optimized database performance in a real Agile team environment.<br><br>
-      I enjoy building full-stack applications that are secure, efficient, and user-friendly. I'm passionate about writing clean, maintainable code and continuously growing as a developer. I'm actively seeking opportunities to apply my skills in a professional software engineering environment.
+      I'm a software developer and Computer Programming &amp; Analysis student at George Brown Polytechnic in Toronto, in the final semester of a three-year advanced diploma, graduating in April 2027.<br><br>
+      I bring a year of hands-on professional experience as a Software Developer at InfoSoft Solutions, where I built and maintained web applications, designed RESTful APIs, and optimized database performance in a real Agile team environment.<br><br>
+      I'm looking for software developer, full-stack and backend roles: an internship or part-time position now, or full-time after graduation. I'm open to remote, hybrid or relocation.
     </div>
     <div class="skills-grid">
-      <div class="skill-card reveal"><div class="skill-icon">💻</div><h4>Languages</h4><p>C, C++, Java, Python, JavaScript, C#</p></div>
-      <div class="skill-card reveal"><div class="skill-icon">🌐</div><h4>Web Development</h4><p>HTML5, CSS3, Node.js, Express, ASP.NET Core, PHP</p></div>
-      <div class="skill-card reveal"><div class="skill-icon">🗄️</div><h4>Databases</h4><p>MySQL, PostgreSQL, SQL (DDL, DML)</p></div>
-      <div class="skill-card reveal"><div class="skill-icon">🛠️</div><h4>Tools</h4><p>Git, GitHub, VS Code, Visual Studio, Postman, GitHub Copilot</p></div>
+      <div class="skill-card reveal"><div class="skill-icon">💻</div><h4>Languages</h4><p>Java, JavaScript, TypeScript, C#, Python, SQL, C, C++, PHP</p></div>
+      <div class="skill-card reveal"><div class="skill-icon">🌐</div><h4>Web Development</h4><p>React, Node.js, Express, Spring Boot, ASP.NET Core, OpenAI API, HTML, CSS, Android</p></div>
+      <div class="skill-card reveal"><div class="skill-icon">🗄️</div><h4>Databases</h4><p>MySQL, PostgreSQL, MongoDB, Data Science</p></div>
+      <div class="skill-card reveal"><div class="skill-icon">🛠️</div><h4>Tools</h4><p>Git, GitHub, Figma, Docker, CI/CD, Visual Studio, VS Code, Postman</p></div>
       <div class="skill-card reveal"><div class="skill-icon">⚙️</div><h4>Concepts</h4><p>Agile, SDLC, REST APIs, Debugging, Unit Testing</p></div>
-      <div class="skill-card reveal"><div class="skill-icon">🔧</div><h4>Other</h4><p>ServiceNow (basic), GitHub Copilot, Postman</p></div>
     </div>
   </div>
 </section>
 
-<section class="section" id="resume">
+<section class="section" id="experience">
   <div class="section-inner">
-    <div class="section-tag reveal"><span class="tag-dot"></span> Skills &amp; Experience</div>
-    <h2 class="reveal">Resume</h2>
-    <div class="resume-light reveal">
-      <div class="resume-light-bar">
-        <div class="resume-light-left">
-          <div class="resume-light-icon">📄</div>
-          <div>
-            <div class="resume-light-name">Yatin_Resume.pdf</div>
-            <div class="resume-light-sub">Computer Programming &amp; Analysis · George Brown College</div>
-          </div>
-        </div>
-        <a class="resume-dl-btn" href="assets/Yatin_Resume.pdf" download>⬇ Download PDF</a>
-      </div>
-      <div class="resume-frame">
-        <iframe src="https://docs.google.com/viewer?url=https://yatinkorat.github.io/portfolio/assets/Yatin_Resume.pdf&embedded=true" width="100%" height="760px" style="display:block;border:none;border-radius:10px;"></iframe>
-      </div>
-      <div class="resume-mobile-btns">
-        <a href="assets/Yatin_Resume.pdf" target="_blank" class="resume-mob-btn">👁 View Resume</a>
-        <a href="assets/Yatin_Resume.pdf" download class="resume-mob-btn secondary">⬇ Download</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="work-samples">
-  <div class="section-inner">
-    <div class="section-tag reveal"><span class="tag-dot"></span> Portfolio</div>
-    <h2 class="reveal">Work Samples</h2>
-    <div class="projects-grid">
-      <div class="project-card reveal">
-        <div>
-          <h3>SmartRoomie – AI-Assisted Roommate Matching System</h3>
-          <p>A full-stack web application that simplifies the roommate search process using intelligent matching logic. Features RESTful APIs for user data management, secure authentication, and a scalable backend architecture built for real-world usage.</p>
-          <div class="tech-row">
-            <span class="tech-tag">Node.js</span><span class="tech-tag">Express</span>
-            <span class="tech-tag">MySQL</span><span class="tech-tag">REST APIs</span>
-            <span class="tech-tag">Authentication</span>
-          </div>
-          <a href="https://github.com/yatinkorat/SmartRoomie-AI-Assisted-Roommate-Matching-System" target="_blank" class="repo-link">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-            View Repository ↗
-          </a>
-        </div>
-        <span class="project-badge">Project 01</span>
-      </div>
-      <div class="project-card reveal">
-        <div>
-          <h3>SecurePass – Event Ticketing Platform</h3>
-          <p>A secure, full-stack ticketing platform supporting event booking, ticket resale, email verification, and transaction management — built with a strong focus on user security and system reliability.</p>
-          <div class="tech-row">
-            <span class="tech-tag">C#</span><span class="tech-tag">PostgreSQL</span>
-            <span class="tech-tag">Authentication</span><span class="tech-tag">Email Verification</span>
-            <span class="tech-tag">Transactions</span>
-          </div>
-          <a href="https://github.com/yatinkorat/GBC_Ticketing_Group_101" target="_blank" class="repo-link">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-            View Repository ↗
-          </a>
-        </div>
-        <span class="project-badge">Project 02</span>
-      </div>
-    </div>
-    <div class="github-bar reveal">
-      <div class="github-left">
-        <div class="github-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-        </div>
-        <div>
-          <div class="github-title">View My GitHub Profile</div>
-          <div class="github-sub">Source code, projects &amp; contributions</div>
-        </div>
-      </div>
-      <a href="https://github.com/yatinkorat" target="_blank" class="github-btn">Visit GitHub ↗</a>
-    </div>
-
-    <div style="margin-top:3.5rem;">
-      <div class="section-tag reveal" style="margin-bottom:1.4rem;"><span class="tag-dot"></span> Professional Experience</div>
+    <div class="section-tag reveal"><span class="tag-dot"></span> Work History</div>
+    <h2 class="reveal">Professional Experience</h2>
       <div class="exp-cards">
         <div class="exp-card reveal">
           <div class="exp-head">
@@ -477,28 +403,97 @@ footer{background:var(--dark);color:#475569;padding:3.5rem 4rem;text-align:cente
         </div>
 
       </div>
+  </div>
+</section>
+
+<section class="section" id="work-samples">
+  <div class="section-inner">
+    <div class="section-tag reveal"><span class="tag-dot"></span> Portfolio</div>
+    <h2 class="reveal">Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div>
+          <h3>SmartRoomie – AI-Assisted Roommate Matching System</h3>
+          <p>A web application that scores roommate compatibility on lifestyle preferences, habits and constraints, and uses the OpenAI API to generate personalized bios and icebreaker messages. Includes REST APIs and secure user authentication.</p>
+          <div class="tech-row">
+            <span class="tech-tag">Node.js</span><span class="tech-tag">Express</span>
+            <span class="tech-tag">MySQL</span><span class="tech-tag">REST APIs</span>
+            <span class="tech-tag">Authentication</span><span class="tech-tag">OpenAI API</span>
+          </div>
+          <a href="https://github.com/yatinkorat/SmartRoomie-AI-Assisted-Roommate-Matching-System" target="_blank" class="repo-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            View Repository ↗
+          </a>
+        </div>
+        <span class="project-badge">Project</span>
+      </div>
+      <div class="project-card reveal">
+        <div>
+          <h3>SecurePass – Event Ticketing Platform</h3>
+          <p>Team project: a ticketing platform supporting event booking, ticket resale, email verification and transaction management.</p>
+          <div class="tech-row">
+            <span class="tech-tag">C#</span><span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">Authentication</span><span class="tech-tag">Email Verification</span>
+            <span class="tech-tag">Transactions</span>
+          </div>
+          <a href="https://github.com/yatinkorat/GBC_Ticketing_Group_101" target="_blank" class="repo-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            View Repository ↗
+          </a>
+        </div>
+        <span class="project-badge">Project</span>
+      </div>
+      <div class="project-card reveal">
+        <div>
+          <h3>OneStock – Point-of-Sale and Inventory System</h3>
+          <p>Capstone project for hardware stores. Team of 4. My role: Business Analyst and QA. Capstone I (September to November 2026) was planning and design only.</p>
+          <div class="status-block"><h4>Done – Capstone I</h4><ul><li>Drafted 7 high-level requirements and parts of the Project Vision</li><li>Owned the Product Backlog and Sprint Backlog</li><li>Co-designed 6 of the 12 Figma screens</li><li>Tested the clickable prototype links with the team</li></ul></div>
+          <div class="status-block planned"><h4>Planned – Capstone II (January to April 2027)</h4><ul><li>Test plan for 14 functional and 18 non-functional requirements</li><li>Jest and Playwright tests, run on every pull request with GitHub Actions</li></ul></div>
+          <div class="stack-label">Team tech stack</div>
+          <div class="tech-row"><span class="tech-tag">Next.js</span><span class="tech-tag">TypeScript</span><span class="tech-tag">Tailwind CSS</span><span class="tech-tag">Node.js</span><span class="tech-tag">Express</span><span class="tech-tag">Socket.IO</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Prisma</span></div>
+        </div>
+        <span class="project-badge">Capstone</span>
+      </div>
+      <div class="project-card reveal">
+        <div>
+          <h3>Landit – Job Application Tracker</h3>
+          <p>Personal project, in progress.</p>
+          <div class="status-block"><h4>Done</h4><ul><li>TypeScript and Express server</li><li>PostgreSQL tables</li><li>Docker setup</li></ul></div>
+          <div class="status-block planned"><h4>Planned</h4><ul><li>Google login</li><li>Job board built with React</li><li>Reading job emails from Gmail</li></ul></div>
+          <div class="stack-label">Built so far with</div>
+          <div class="tech-row"><span class="tech-tag">TypeScript</span><span class="tech-tag">Express</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Docker</span></div>
+        </div>
+        <span class="project-badge">In progress</span>
+      </div>
     </div>
+    <div class="github-bar reveal">
+      <div class="github-left">
+        <div class="github-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </div>
+        <div>
+          <div class="github-title">View My GitHub Profile</div>
+          <div class="github-sub">Source code, projects &amp; contributions</div>
+        </div>
+      </div>
+      <a href="https://github.com/yatinkorat" target="_blank" class="github-btn">Visit GitHub ↗</a>
+    </div>
+
   </div>
 </section>
 
 <section class="section" id="education">
   <div class="section-inner">
-    <div class="section-tag reveal"><span class="tag-dot"></span> Credentials &amp; Documents</div>
-    <h2 class="reveal">Education &amp; Acknowledgements</h2>
+    <div class="section-tag reveal"><span class="tag-dot"></span> Credentials</div>
+    <h2 class="reveal">Education</h2>
     <div class="edu-timeline">
       <div class="edu-item reveal">
         <div class="edu-node"></div>
         <div class="edu-card">
-          <h3>Computer Programming and Analysis, Diploma</h3>
-          <div class="edu-school">George Brown College · Toronto, ON</div>
-          <div class="edu-years">September 2024 – April 2027 (Expected)</div>
-          <ul>
-            <li>Developed full-stack web applications using HTML, CSS, JavaScript, Node.js, and Express</li>
-            <li>Designed and implemented relational databases using MySQL and PostgreSQL</li>
-            <li>Collaborated in team-based Agile projects for system design, development, testing, and deployment</li>
-            <li>Built secure applications using authentication, REST APIs, and database integration</li>
-            <li>Applied debugging and problem-solving to improve application performance</li>
-          </ul>
+          <h3>Computer Programming and Analysis, Advanced Diploma</h3>
+          <div class="edu-school">George Brown Polytechnic · Toronto, ON</div>
+          <div class="edu-years">September 2024 – April 2027 (Expected) · GPA 3.67/4.0</div>
+          <div class="edu-honour">🏆 Dean's List: Fall 2024, Winter 2025, Winter 2026</div>
         </div>
       </div>
       <div class="edu-item reveal">
@@ -506,96 +501,21 @@ footer{background:var(--dark);color:#475569;padding:3.5rem 4rem;text-align:cente
         <div class="edu-card">
           <h3>Information Technology, Diploma</h3>
           <div class="edu-school">Government Polytechnic Rajkot · India</div>
-          <div class="edu-years">September 2019 – September 2022</div>
+          <div class="edu-years">September 2019 – September 2022 · CGPA 9.41/10</div>
         </div>
       </div>
-    </div>
-    
-    
-    <div class="awards-section reveal">
-      <div class="section-tag" style="margin-bottom:1.4rem;"><span class="tag-dot"></span> Academic Awards</div>
-      <div class="awards-grid">
-        <div class="award-card">
-          <div class="award-top">
-            <div class="award-icon">🏆</div>
-            <div class="award-badge">Fall 2024</div>
-          </div>
-          <div class="award-title">Dean's Honour List</div>
-          <div class="award-school">George Brown College · Centre for Arts, Design and Information Technology</div>
-          <div class="award-desc">Awarded for achieving a Term GPA of 3.5 or higher. Signed by Ana Rita Morais, Dean.</div>
-          <a href="assets/Dean_letter_Sem1.pdf" target="_blank" class="award-link">View Letter ↗</a>
-        </div>
-        <div class="award-card">
-          <div class="award-top">
-            <div class="award-icon">🏆</div>
-            <div class="award-badge">Winter 2025</div>
-          </div>
-          <div class="award-title">Dean's Honour List</div>
-          <div class="award-school">George Brown College · Centre for Arts, Design and Information Technology</div>
-          <div class="award-desc">Awarded for achieving a Term GPA of 3.5 or higher. Signed by Ana Rita Morais, Dean.</div>
-          <a href="assets/Dean_letter_Sem2.pdf" target="_blank" class="award-link">View Letter ↗</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="transcript-wrap reveal">
-      <div class="resume-light">
-        <div class="resume-light-bar">
-          <div class="resume-light-left">
-            <div class="resume-light-icon">📋</div>
-            <div>
-              <div class="resume-light-name">Academic Transcript — George Brown College</div>
-              <div class="resume-light-sub">Computer Programming &amp; Analysis · Unofficial · Overall GPA: 3.65</div>
-            </div>
-          </div>
-          <a class="resume-dl-btn" href="assets/Transcript.pdf" download>⬇ Download PDF</a>
-        </div>
-        <div class="resume-frame">
-            <iframe src="assets/Transcript.pdf#toolbar=0&navpanes=0&scrollbar=0" width="100%" height="760px" style="display:block;border:none;border-radius:10px;"></iframe>
-        </div>
-        <div class="resume-mobile-btns">
-          <a href="assets/Transcript.pdf" target="_blank" class="resume-mob-btn">👁 View Transcript</a>
-          <a href="assets/Transcript.pdf" download class="resume-mob-btn secondary">⬇ Download</a>
-        </div>
-      </div>
-    </div>
-    <div class="certs-section reveal" style="margin-top:2.5rem;">
-      <div class="section-tag" style="margin-bottom:1.4rem;"><span class="tag-dot"></span> Certificates &amp; Diplomas</div>
-      <div class="cert-grid">
-        <div class="cert-card">
-          <div class="cert-icon">🎓</div>
-          <div class="cert-body">
-            <div class="cert-title">Information Technology, Diploma (3-Year)</div>
-            <div class="cert-school">Government Polytechnic Rajkot · India</div>
-            <div class="cert-year">September 2019 – September 2022</div>
-            <div class="cert-gpa">CGPA: 9.41 / 10</div>
-            <span class="cert-badge completed">✓ Completed</span>
-          </div>
-        </div>
-        <div class="cert-card">
-          <div class="cert-icon">📘</div>
-          <div class="cert-body">
-            <div class="cert-title">Computer Programming &amp; Analysis, Advanced Diploma</div>
-            <div class="cert-school">George Brown College · Toronto, ON</div>
-            <div class="cert-year">September 2024 – April 2027 (Expected)</div>
-            <span class="cert-badge inprogress">⏳ In Progress</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+    </div>  </div>
 </section>
 
 <footer>
-  <div class="footer-logo">YK</div>
   <div class="footer-name">Yatin Korat</div>
-  <div class="footer-sub">
-    Software Developer &amp; Computer Programming &amp; Analysis Student<br>
-    📍 North York, Ontario &nbsp;·&nbsp; ✉️ yatin.korat@georgebrown.ca &nbsp;·&nbsp; 📞 (289) 890-2804
+  <div class="footer-sub">Software Developer · North York, Ontario</div>
+  <div class="footer-links">
+    <a href="mailto:yatinkorat209@gmail.com">yatinkorat209@gmail.com</a>
+    <a href="https://www.linkedin.com/in/yatin-korat-812b4b31b/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/yatinkorat" target="_blank" rel="noopener">GitHub</a>
   </div>
-  <div class="footer-divider"></div>
-  <div class="footer-copy">© 2026 Yatin Korat · George Brown College · Computer Programming &amp; Analysis</div>
+  <div class="footer-copy">© 2026 Yatin Korat</div>
 </footer>
 
 <script>
